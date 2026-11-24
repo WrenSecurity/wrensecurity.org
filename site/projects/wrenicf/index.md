@@ -2,11 +2,12 @@
 title: Wren:ICF
 description: Wren:ICF is the open-source Identity Connector Framework for Java and .NET, with ready-made connectors for LDAP, SQL, SSH, REST, PowerShell and more.
 sidebarDepth: 2
+pageClass: project-overview
 ---
 
 # Wren:ICF
 
-## Overview
+![Wren:ICF](/project/wrenicf-logo.svg)
 
 Wren:ICF is an umbrella brand encompassing community-developed _Identity Connector Framework_ as well as a set of
 production-ready connectors – LDAP, Office 365, SSH, SQL, PowerShell, REST and many more.
