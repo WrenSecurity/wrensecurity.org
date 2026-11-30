@@ -63,6 +63,8 @@ Partnership is intended for organizations with experience in identity and access
 
 Relevant experience with Wren Security is valuable, while broader IAM expertise and the ability to design, deliver, and maintain production environments are equally important.
 
+[Certified Partner](/partners/#certified-partners) status is granted to partners who have delivered or supported a production deployment of Wren Security.
+
 ## How Collaboration Starts
 
 <Timeline>
