@@ -2,11 +2,12 @@
 title: Wren:IG
 description: Wren:IG is an open-source identity gateway that adds single sign-on and SAML, OAuth 2.0 and OpenID Connect protection to any application behind it.
 sidebarDepth: 2
+pageClass: project-overview
 ---
 
 # Wren:IG
 
-## Overview
+![Wren:IG](/project/wrenig-logo.svg)
 
 Place an identity gateway in front of your applications, microservices, and APIs to ensure consistent security
 measures, regardless of their technology or authentication capabilities. Including the most problematic legacy

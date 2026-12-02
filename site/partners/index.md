@@ -4,11 +4,11 @@ description: Wren Security's certifying, implementation and infrastructure partn
 certPartners:
   - name: Orchitech s.r.o.
     url: https://orchi.tech/en/
-    logo: orchitech.png
+    logo: orchitech.svg
 implPartners:
   - name: Orchitech s.r.o.
     url: https://orchi.tech/en/
-    logo: orchitech.png
+    logo: orchitech.svg
     email: info@orchitech.cz
     region: Europe
   - name: Ideal IT Solutions s.r.o.
@@ -70,9 +70,9 @@ Orchitech provides services for organizations running Wren Security in productio
 
 <Partners :data="frontmatter.certPartners" />
 
-## Certified Partners
+## Certified Implementation Partners
 
-Certified Partners are system integrators and IAM consultants with experience designing, deploying, integrating, and maintaining Wren Security environments.
+Certified Implementation Partners are system integrators and IAM consultants with experience designing, deploying, integrating, and maintaining Wren Security environments.
 
 <CardGrid :columns="2">
   <PartnerCard v-for="partner of frontmatter.implPartners" :key="partner.name" :partner="partner" variant="outline-soft" />

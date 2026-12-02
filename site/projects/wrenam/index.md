@@ -2,11 +2,12 @@
 title: Wren:AM
 description: Wren:AM is an open-source access management server with single sign-on, multi-factor and adaptive authentication, and federation over OAuth 2.0, OIDC and SAML.
 sidebarDepth: 2
+pageClass: project-overview
 ---
 
 # Wren:AM
 
-## Overview
+![Wren:AM](/project/wrenam-logo.svg)
 
 A secure portal for your digital services. Use Wren:AM to establish consistent access policies and advanced
 observability across all your applications, cloud services and IT infrastructure with minimal effort. Avoid

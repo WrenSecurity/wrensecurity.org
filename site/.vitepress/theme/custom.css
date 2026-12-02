@@ -17,6 +17,29 @@
   margin-bottom: 8px;
 }
 
+.project-overview .vp-doc h1 + p {
+  float: right;
+  margin: 32px 0 0 56px;
+}
+
+.project-overview .vp-doc h1 + p img {
+  height: 88px;
+  width: auto;
+  margin: 0;
+}
+
+/* Vitepress wraps image (logo) by default to a paragraph */
+.project-overview .vp-doc h1 + p + p {
+  display: flow-root;
+  margin-top: 32px;
+}
+
+@media (max-width: 767px) {
+  .project-overview .vp-doc h1 + p {
+    display: none;
+  }
+}
+
 .vp-doc a.VPButton {
   text-decoration: none;
 }

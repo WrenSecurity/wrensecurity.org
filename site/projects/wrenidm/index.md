@@ -2,11 +2,12 @@
 title: Wren:IDM
 description: Wren:IDM is an open-source identity management platform for identity lifecycle management, provisioning, approval workflows, auditing and user self-service.
 sidebarDepth: 2
+pageClass: project-overview
 ---
 
 # Wren:IDM
 
-## Overview
+![Wren:IDM](/project/wrenidm-logo.svg)
 
 Regain control over people's access. Use Wren:IDM to streamline your identity governance and gain full control
 over where and why users have access. Increase productivity with efficient access provisioning. Reduce operational

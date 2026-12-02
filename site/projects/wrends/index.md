@@ -2,11 +2,12 @@
 title: Wren:DS
 description: Wren:DS is an open-source, LDAPv3-compliant directory service for the Java platform with a REST API, replication and fine-grained access control.
 sidebarDepth: 2
+pageClass: project-overview
 ---
 
 # Wren:DS
 
-## Overview
+![Wren:DS](/project/wrends-logo.svg)
 
 Efficiently store and organize your digital identities, even in the most complex IT environments. Wren:DS provides
 a secure and scalable directory service that complies with industry standards.
