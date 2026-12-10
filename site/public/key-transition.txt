@@ -1,0 +1,65 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA384
+
+OpenPGP Key Transition Statement for Wren Security
+Date: 2026-12-10
+
+The Wren Security project is replacing its release signing key. The old
+key is an RSA 2048-bit key created in 2017. The new key uses NIST P-384.
+Its primary key is stored securely and is used only to certify subkeys.
+Release signatures are made with dedicated signing subkeys.
+
+This statement is signed with both the old and the new key, to confirm
+that the transition is authorized by the holder of the old key.
+
+The old key was:
+
+  pub   rsa2048 2017-07-02 [SC]
+        55D6 ADA2 8F57 96F7 3ED4  F841 0E17 DF45 C081 F89B
+  uid   Wren Security (Official signing key of the Wren Security project) <info@wrensecurity.org>
+
+The new key is:
+
+  pub   nistp384 2026-12-09 [C] [expires: 2031-12-08]
+        B0DB D7CF C174 91BE 31EE  95BF 9CBA F0F7 AB41 E1E1
+  uid   Wren Security (Release Signing Key) <releases@wrensecurity.org>
+  sub   nistp384 2026-12-09 [S] [expires: 2028-12-08]
+        E76C 9F32 B02D CEFC B559  875E B48E 7537 5C54 9A6F
+  sub   nistp384 2026-12-09 [S] [expires: 2028-12-08]
+        08FB F7A1 F20A 860C 2273  B3F7 3011 8BC1 F539 BDB7
+
+All Wren Security releases published from 2027-01-01 onwards will be
+signed with the new key. The old key will no longer be used to sign
+releases. It has not been compromised, and it remains valid for
+verifying releases published before this date.
+
+The old key has signed the new key, and the new key has signed the old
+key. If you trust the old key, you can verify that certification:
+
+  gpg --check-sigs B0DBD7CFC17491BE31EE95BF9CBAF0F7AB41E1E1
+
+The new public key is available from:
+
+  https://wrensecurity.org/KEYS
+  keys.openpgp.org
+
+If you have signed the old key, please consider verifying the new key
+and signing it as well. When verifying artifacts with Maven, Gradle or
+similar tools, please add the new key to your list of trusted keys.
+
+Questions about this transition can be sent to info@wrensecurity.org.
+-----BEGIN PGP SIGNATURE-----
+
+iQFPBAEBCQA5FiEEVdatoo9Xlvc+1PhBDhffRcCB+JsFAmsa4iEbFIAAAAAABAAO
+bWFudTIsMi41KzEuMTIsMCwzAAoJEA4X30XAgfibWOMH/2kSIfpm80L9+CtIK/R9
+AhHyionw4hd/b1MaZ+P8+/W7v4fHaaguxiT2+KxZUJSDAG2RbLdVi3gT0gNZmqMy
+MMjrHGeQdDc36XafwveXyh64uzqLglab2m8FkBT4ye1g+RfNJbc+1xDKVLFclGKG
+G/giuwZW5orsbMDfxLowab9DrYCAXHNOiHQPnE9Lh4JubjWd40nFSxteBEBpwNG+
+Kkq+kFTiGxJVYDmCa+lXL9H0USurcaAreuD3+R652ZgEEFM+NGwHT4uH1cFs+RWw
+6LSQgND2bV1ryOxdqEpG2l9v2qDsvIpTiNJXAzpfne/9M7G5Qr3Qm/Bf6l/7pPge
+eU6IsQQBEwkAORYhBOdsnzKwLc78tVmHXrSOdTdcVJpvBQJrGuIiGxSAAAAAAAQA
+Dm1hbnUyLDIuNSsxLjEyLDAsMwAKCRC0jnU3XFSabwHoAYCzMOw+UoStn3TR6f8/
+H2XTzirIVK2Zsx7hy2VjnDTC+KkuC/HTd7NNADFgIdtJaHEBgJ/7K/B/7mSBEOy8
+9fQMXmArGP92l8lRPBsJAwg2MeOKgO+MQZCg4y9n+lk2EMUYIw==
+=qMa0
+-----END PGP SIGNATURE-----
