@@ -69,6 +69,7 @@ export default defineConfig({
           { text: 'Contact', link: '/community/contact' },
           { text: 'Get Involved', link: '/community/join' },
           { text: 'Disclosure Policy', link: '/community/disclosure' },
+          { text: 'Signing Keys', link: '/community/signing-keys' },
         ]
       },
       {
@@ -136,6 +137,7 @@ export default defineConfig({
             { text: 'Contact', link: '/community/contact' },
             { text: 'Get Involved', link: '/community/join' },
             { text: 'Disclosure Policy', link: '/community/disclosure' },
+            { text: 'Signing Keys', link: '/community/signing-keys' },
           ]
         }
       ],
